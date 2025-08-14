@@ -5,12 +5,23 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
-
     <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
     <%= javascript_importmap_tags %>
   </head>
-
   <body>
-    <%= yield %>
+    <header>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary py-3">
+        <div class="container-fluid d-flex justify-content-evenly">
+          <%= link_to "My lists", lists_path, class:"btn btn-outline-secondary" %>
+          <%= link_to "Create a new list", new_list_path, class:"btn btn-outline-success" %>
+        </div>
+      </nav>
+    </header>
+    <div class="">
+      <%= image_tag "banner.jpg", class:"container-fluid object-fit-cover opacity-75", alt:"banner picture of a cinema", height:200 %>
+    </div>
+    <main class="container">
+      <%= yield %>
+    </main>
   </body>
 </html>

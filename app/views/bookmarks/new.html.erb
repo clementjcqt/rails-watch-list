@@ -1,0 +1,10 @@
+<%= simple_form_for [@list, @bookmark], html: { class: "mt-4" } do |f| %>
+  <%= f.association :movie %>
+  <%= f.input :comment,
+    label: "Add comment about the movie",
+    label_html: { class: "form-label fw-semibold" },
+    input_html: { class: "form-control" },
+    wrapper_html: { class: "mb-3" }
+  %>
+  <%= f.button :submit, class: 'btn btn-outline-primary mt-3' %>
+<% end %>
