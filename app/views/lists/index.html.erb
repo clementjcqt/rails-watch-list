@@ -1,9 +1,8 @@
-
 <h1 class="my-4 text-center">My lists</h1>
 <div class="cards d-flex gap-5 justify-content-center my-2">
   <% @lists.each do |list| %>
     <div class="card" style="width: 18rem;">
-      <img src="<%= list.img_url %>" alt="image of cinema genres" style="height:15rem;">
+      <%= cl_image_tag list.photo.key, height: 300, width: 400, crop: :fill %>
       <div class="card-body">
         <%= link_to list.name, list_path(list), class:"btn btn-outline-dark"%>
       </div>

@@ -5,7 +5,7 @@
 <div class="cards d-flex justify-content-start gap-4 my-2">
   <% @bookmarks.each do |bookmark| %>
     <div class="card" style="width: 18rem;">
-      <img src="<%= bookmark.movie.poster_url %>" class="card-img-top " alt="...">
+      <%= cl_image_tag @list.photo.key, height: 300, width: 400, crop: :fill %>
       <div class="card-body justify-content-between">
         <h5 class="card-title"><%= bookmark.movie.title %></h5>
         <p class="card-text"><%= bookmark.comment %></p>

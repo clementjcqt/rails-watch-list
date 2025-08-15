@@ -1,5 +1,6 @@
 <h1 class="my-4">Create a new list</h1>
 <%= simple_form_for(@list, html: { class: "mt-4 shadow-sm col-4 p-4" }) do |f| %>
   <%= f.input :name%>
+  <%= f.input :photo, as: :file %>
   <%= f.button :submit, "Submit", class: "btn btn-warning mt-3" %>
 <% end %>
